@@ -154,8 +154,8 @@
 
 ;; group files by year and exclude them from here every january
 (setq org-refile-targets
-      '(("~/orgfiles/archive-24.org" :maxlevel . 1)
-        ("~/orgfiles/today.org" :maxlevel . 1)))
+      '(("~/orgfiles/archive-26.org" :maxlevel . 1)
+        ("~/orgfiles/today.org" :maxlevel . 2)))
 
 (advice-add 'org-refile :after 'org-save-all-org-buffers)
 
@@ -177,6 +177,7 @@
 (setq projectile-indexing-method 'alien)
 (setq projectile-generic-command nil)
 (setq projectile-track-known-projects-automatically nil)
+;; (setq projectile-fd-executable fd)
 
 ;;;; ivy
 (ivy-mode 1)
@@ -200,7 +201,7 @@
 (add-hook 'go-mode-hook #'lsp-deferred)
 
 ;; gopls doesn't work well out of the box in files with build tags
-(setq lsp-go-build-flags [ "-tags=integration,poketest" ])
+(setq lsp-go-build-flags [ "-tags=integration,poketest,e2e" ])
 
 ;;;; lsp
 (require 'lsp-mode)
@@ -232,5 +233,5 @@
 (setq scheme-program-name "mit-scheme")
 
 ;;;; Calculate hours worked for a day in today.org
-(add-to-list 'load-path "~/.emacs.d/")
+(add-to-list 'load-path "~/.emacs.d/custom-functions/")
 (require 'hours-worked)
