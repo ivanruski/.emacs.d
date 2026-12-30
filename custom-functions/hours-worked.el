@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 ;;; hours-worked.el --- Calculate hours worked from time blocks in Org Mode
 
 (require 'org)

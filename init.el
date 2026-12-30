@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (require 'package)
 (add-to-list 'package-archives
              '("melpa" . "https://melpa.org/packages/"))
@@ -216,22 +217,9 @@
 (setq lsp-lens-enable nil)
 (setq lsp-enable-snippet nil)
 
-;;;; prettier
-
-;; First install with "npm install -g prettier" and make sure Emacs can find the
-;; "prettier" command
-(require 'prettier-js)
-
-;;;; typescript
-(require 'typescript-mode)
-(add-hook 'typescript-mode-hook #'lsp-deferred)
-(add-hook 'typescript-mode-hook 'prettier-js-mode)
-
-(setq typescript-indent-level 4)
-
 ;;;; Scheme
 (setq scheme-program-name "mit-scheme")
 
 ;;;; Calculate hours worked for a day in today.org
-(add-to-list 'load-path "~/.emacs.d/custom-functions/")
-(require 'hours-worked)
+;; (add-to-list 'load-path "~/.emacs.d/custom-functions/")
+;; (require 'hours-worked)

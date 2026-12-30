@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 ;; Place to save simple functions I need to execute from time to time
 
 ;; create ibuffer groups based on frequently used directories

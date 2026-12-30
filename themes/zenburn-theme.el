@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 ;;; zenburn-theme.el --- A low contrast color theme for Emacs.
 
 ;; Copyright (C) 2011-2020 Bozhidar Batsov
